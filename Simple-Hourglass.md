@@ -3,11 +3,11 @@
 
 Abstract
 ---
-This repository demonstrates how to use Ear-Pen dataset project to train the model and complete the recognition task. The training data is from [here](https://github.com/SunnerLi/Ear-Pen). 
+This repository demonstrates how to use Ear-Pen dataset project to train the model and complete the recognition task. The training data is from [here](https://github.com/SunnerLi/Ear-Pen). The architecture of these models are just like the horizontal hourglass and they really did the good job in such these tasks. The tasks include pixel segmentation, object recognition, denoising, super-resolution...etc.     
 
 Introduction
 ---
-In 2015, the fully convolutional neural network (FCN) bring a big bang to the recognition territory. From then on, there're many similar but creative model that had been created. The models included U-Net, SegNet, DeconvNet and very deep residual encoder decoder (RedNet)...etc. In these project, **FCN, UNet and RedNet** are implemented to do the object recognition. The goal is to recognize and localize the target toward green earphone and red pen.     
+In 2015, the fully convolutional neural network (FCN) bring a big bang to the recognition territory[1]. From then on, there're many similar but creative model that had been created. The models included U-Net[2], SegNet, DeconvNet and very deep residual encoder decoder (RedNet)...etc[3]. In these project, **FCN, UNet and RedNet** are implemented to do the object recognition. The goal is to recognize and localize the target toward green earphone and red pen.     
 
 Unfortunately, there is still some trouble to implement pooling indice mechanism which will be adopt in SegNet and DeconvNet. Moreover, there's only GPU implementation toward max pooling with argmax mask in tensorflow. As the result, the both model will not be mentioned in this project.    
 
