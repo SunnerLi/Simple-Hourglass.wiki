@@ -4,3 +4,9 @@
 Abstract
 ---
 This repository demonstrates how to use Ear-Pen dataset project to train the model and complete the recognition task. The training data is from [here](https://github.com/SunnerLi/Ear-Pen). 
+
+Introduction
+---
+In 2015, the fully convolutional neural network (FCN) bring a big bang to the recognition territory. From then on, there're many similar but creative model that had been created. The models included U-Net, SegNet, DeconvNet and very deep residual encoder decoder (RedNet)...etc. In these project, FCN, UNet and RedNet are implemented to do the object recognition. The goal is to recognize and localize the target toward green earphone and red pen.     
+
+Unfortunately, there is still some trouble to implement pooling indice mechanism which will be adopt in SegNet and DeconvNet. Moreover, there's only GPU implementation toward max pooling with argmax mask. As the result, the both model will not be mentioned in this project.    
