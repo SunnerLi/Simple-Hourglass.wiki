@@ -18,7 +18,8 @@ The following image illustrates the architecture of three models in order.
 
 Result
 ---
-_undo_    
+In my experiment, the images and annotations are both shrieked for 10 times. As the result, the size of the data is 104*78. In each model, the program trained it for 500 epochs. The testing results are shown below:    
+![](https://raw.githubusercontent.com/SunnerLi/Simple-Hourglass/master/img/whole_test.png)
 
 Hardward and recommend
 ---
